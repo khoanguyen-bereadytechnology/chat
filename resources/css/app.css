@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@tailwind variants;
+
+.fi-input-wrp-input{
+    max-height: 500px;
+}
+
+.fi-fo-rich-editor-toolbar{
+    position: sticky;
+    top: 0;
+    background-color: #fff;
+}
